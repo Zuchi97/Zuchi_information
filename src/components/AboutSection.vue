@@ -7,7 +7,7 @@
         <div class="wrapper-about-text">
           <p>
             專長為網頁設計、影像辨識與資料庫系統，證照備有AI-900 AI 人工智慧基礎與電子工業丙級。</br>
-            曾參加機器人商務開發競賽獲取獎項。
+            曾參加機器人商務開發競賽獲取獎項，最近正在學習Vue的開發以及AI輔助工具。
           </p>
           <div class="about__title">Used Technologies</div>
           <ul class="about__skill-list">
@@ -30,7 +30,7 @@ export default {
   data() {
     return {
       skills: ["Git/Github", "HTML", "CSS", "JavaScript"],
-      learning: ["Vue", "UI/UX"]
+      learning: ["Vue", "UI/UX", "AI Tools"]
     }
   }
 }

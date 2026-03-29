@@ -3,7 +3,6 @@
     <AppHeader />
     <main>
       <HeroSection />
-      <!-- <WorksSection /> -->
       <AboutSection />
     </main>
   </div>

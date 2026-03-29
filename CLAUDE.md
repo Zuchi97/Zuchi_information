@@ -24,7 +24,6 @@ No test or lint scripts are configured.
 - `AppHeader` — sticky nav with logo and mobile hamburger toggle; smooth-scrolls to `#home`, `#about`, `#contact`
 - `HeroSection` — intro banner with profile image and social icons
 - `AboutSection` — two skill lists (current + learning) with profile photo
-- `WorksSection` — portfolio grid of three projects
 
 Each section is self-contained with scoped styles. All sections use the same responsive breakpoints: desktop ≥1024px, tablet 768–1023px, mobile <768px.
 
